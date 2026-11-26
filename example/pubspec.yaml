@@ -1,0 +1,16 @@
+name: apiissues_example
+description: >-
+  Self-contained example application demonstrating apiissues initialization,
+  Dio & http monitoring, persistent offline queueing, restart recovery, and
+  runtime enable/disable controls using mock endpoints.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  apiissues:
+    path: ../
+  dio: ^5.4.0
+  http: ^1.2.0

@@ -1,0 +1,19 @@
+name: apiissues
+description: >-
+  apiissues.com Flutter SDK — report HTTP/Dio/timeout/network API failures to your
+  dashboard with offline queue, retries, and privacy sanitization.
+  Setup with only appId + integrationKey.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  dio: ^5.4.0
+  http: ^1.2.0
+  meta: ^1.11.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.25.0
